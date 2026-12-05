@@ -103,4 +103,3 @@ jobs:
           name: FK-Native-Test
           path: salida/FK-Native-Test.apk
           if-no-files-found: error
-          
